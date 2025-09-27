@@ -1,0 +1,31 @@
+class Remoteurls {
+  static String baseUrl = "adocities.com";
+  static String onboarding = "get_onboarding_screen";
+  static String homepage = "get_homepage_element";
+  static String detailScreen = "get_item_details";
+  static String signupScreen = "post_signup";
+  static String loginScreen = "post_signin";
+  static String addToCart = "insert_into_cart";
+  static String getCartItems = "get_cart_items";
+  static String siteproSignup = "post_site_provider_signup";
+  static String removeCart = "remove_from_cart";
+  static String updateUserProfile = "update_user_profile";
+  static String addLed = "add_led_screen";
+  static String addSalientFeatures = "add_salient_features";
+  static String uploadMedia = "led_screens/add_media";
+  static String getState = "get_state";
+  static String getPrice = "add_price";
+  static String addHoarding = "add_hoarding";
+  static String district = "post_district";
+  static String city = "post_city";
+  static String getLeds = "led_screen_listing";
+  static String addPackage = "api/v1/add_package";
+  static String addPackageItem = "add_package_items";
+  static String getPackageItem = "get_package_item_listing";
+  static String getDashboard = "site-provider/dashboard";
+  static String addFavourite = "favourites/add";
+  static String updateCart = "update_cart_item_quantity";
+  static String checkout = "process-order";
+  static String noAuthDetail = "get_item_details_no_auth";
+  static String subPackage = "subscribe_to_package";
+}

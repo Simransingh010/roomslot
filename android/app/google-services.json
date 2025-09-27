@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "426306872483",
+    "project_id": "addocities",
+    "storage_bucket": "addocities.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426306872483:android:c12e0c6aa4dfdf41990b16",
+        "android_client_info": {
+          "package_name": "com.iqwing.adocities"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA529NUcs28aksXh5dpEpa97eWC64WiIQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
